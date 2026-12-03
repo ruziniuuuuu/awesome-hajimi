@@ -5,108 +5,109 @@ collections of hajimi (哈基米 in Chinese) on the Internet.
 
 | 视频标题 (Title) | 封面 | 播放量 (Views) | 发布日期 (Date) |
 |---|---|---|---|
-| [【不再曼波】让虎纹章鱼音乐会唱哈基米让乐团团员现场破防？](https://www.bilibili.com/video/BV1LY1BzPEV8) | <img src="assets/covers/BV1LY1BzPEV8.jpg" alt="cover" width="120"> | 1665 | 2026-12-01 |
-| [飞天狙凤凰曼波1+2职业被水鬼流盾狗BUG刀团灭，当场打没一人仿佛昨日剧情重现，这被砍成臊子了真能绷住吗](https://www.bilibili.com/video/BV1nJ1izNEQX) | <img src="assets/covers/BV1nJ1izNEQX.jpg" alt="cover" width="120"> | 2793 | 2026-12-01 |
-| [记录一下「猫片」：老九玩弄哈基米，挑战猫手在上！](https://www.bilibili.com/video/BV1qM1qzaEEG) | <img src="assets/covers/BV1qM1qzaEEG.jpg" alt="cover" width="120"> | 969 | 2026-12-01 |
-| [依旧月初哈基米😡😡😡](https://www.bilibili.com/video/BV1WX1izkEj6) | <img src="assets/covers/BV1WX1izkEj6.jpg" alt="cover" width="120"> | 854 | 2026-12-01 |
-| [正在展示流浪原因的哈基米](https://www.bilibili.com/video/BV1AR1iz3Enx) | <img src="assets/covers/BV1AR1iz3Enx.jpg" alt="cover" width="120"> | 2557 | 2026-12-01 |
-| [我对小猫的溺爱程度](https://www.bilibili.com/video/BV1Wg1ezYEC1) | <img src="assets/covers/BV1Wg1ezYEC1.jpg" alt="cover" width="120"> | 3846 | 2026-12-01 |
-| [今年第一场静电气球角逐赛开始！](https://www.bilibili.com/video/BV1Wu1ezPEw3) | <img src="assets/covers/BV1Wu1ezPEw3.jpg" alt="cover" width="120"> | 5588 | 2026-12-01 |
-| [小猫吃锅包肉](https://www.bilibili.com/video/BV1N11ezzE4z) | <img src="assets/covers/BV1N11ezzE4z.jpg" alt="cover" width="120"> | 3578 | 2026-12-01 |
-| [最幽默生物之生死基米斗是什么梗？【网梗指南】](https://www.bilibili.com/video/BV1V81ezSEbG) | <img src="assets/covers/BV1V81ezSEbG.jpg" alt="cover" width="120"> | 6688 | 2026-12-01 |
-| [【张大狗】不知道为什么哈基米总爱把腾讯当成假想敌，攻击腾讯亏本用AI但人家叫投资，老米也在做AI啊而且是真在亏本](https://www.bilibili.com/video/BV1Vb1eznEJw) | <img src="assets/covers/BV1Vb1eznEJw.jpg" alt="cover" width="120"> | 1127 | 2026-12-01 |
-| [哈基米过马路专挑红灯走](https://www.bilibili.com/video/BV1jN1vzdEvW) | <img src="assets/covers/BV1jN1vzdEvW.jpg" alt="cover" width="120"> | 1161 | 2026-12-01 |
-| [哈基米这辈子直了](https://www.bilibili.com/video/BV1dT1vzWEWD) | <img src="assets/covers/BV1dT1vzWEWD.jpg" alt="cover" width="120"> | 4.1万 | 2026-12-01 |
-| [哈基米跑冰面上去了 冰碎了](https://www.bilibili.com/video/BV1LN1vzdEZP) | <img src="assets/covers/BV1LN1vzdEZP.jpg" alt="cover" width="120"> | 210 | 2026-12-01 |
-| [两只哈基米被弃养在路边当流浪猫](https://www.bilibili.com/video/BV1V31vzQEFW) | <img src="assets/covers/BV1V31vzQEFW.jpg" alt="cover" width="120"> | 2392 | 2026-12-01 |
-| [哈基米抢鱼](https://www.bilibili.com/video/BV1Rg1vzHEcL) | <img src="assets/covers/BV1Rg1vzHEcL.jpg" alt="cover" width="120"> | 1422 | 2026-12-01 |
-| [小麦养了一只哈基米](https://www.bilibili.com/video/BV15M1vz9E9d) | <img src="assets/covers/BV15M1vz9E9d.jpg" alt="cover" width="120"> | 2697 | 2026-12-01 |
-| [【实况足球手游】周精选竟上架可兑换？-周三赖斯戈登可兑换投资建议-哈基米双风格不错](https://www.bilibili.com/video/BV15M1vz9EpT) | <img src="assets/covers/BV15M1vz9EpT.jpg" alt="cover" width="120"> | 1.2万 | 2026-12-01 |
-| [猫咪第一时间带你溜达七万平林地的日常](https://www.bilibili.com/video/BV1Fo1ezwErD) | <img src="assets/covers/BV1Fo1ezwErD.jpg" alt="cover" width="120"> | 6451 | 2026-12-01 |
-| [哈基米闯大祸！孙女被抓伤 婆婆没带去打疫苗 现需抢救](https://www.bilibili.com/video/BV1Gt1azVE59) | <img src="assets/covers/BV1Gt1azVE59.jpg" alt="cover" width="120"> | 1.5万 | 2026-12-01 |
-| [盘点幽默基米斗](https://www.bilibili.com/video/BV12x1vz3E8M) | <img src="assets/covers/BV12x1vz3E8M.jpg" alt="cover" width="120"> | 2680 | 2026-12-01 |
-| [爽基米](https://www.bilibili.com/video/BV1Kr1azeEnH) | <img src="assets/covers/BV1Kr1azeEnH.jpg" alt="cover" width="120"> | 1853 | 2026-12-01 |
-| [马儿蹦跳传说｜你的爱马在唱哈基米【哈基米音乐·4K60·Hi-Res】](https://www.bilibili.com/video/BV1Vx1azyEfF) | <img src="assets/covers/BV1Vx1azyEfF.jpg" alt="cover" width="120"> | 180 | 2026-12-01 |
-| [开启新征程2｜领航员，曼波小队已就位【哈基米音乐·4K60·Hi-Res·杜比全景声】](https://www.bilibili.com/video/BV1Da1az6E1o) | <img src="assets/covers/BV1Da1az6E1o.jpg" alt="cover" width="120"> | 183 | 2026-12-01 |
-| [哈基米给用户拍马屁be like](https://www.bilibili.com/video/BV1ue1azuEUC) | <img src="assets/covers/BV1ue1azuEUC.jpg" alt="cover" width="120"> | 3090 | 2026-12-01 |
-| [【全动态Live2D】最最可爱的大肥鱼桌宠更新啦！哈基米登场！【B站AI创造公开赛】](https://www.bilibili.com/video/BV1Gu1YzLEgn) | <img src="assets/covers/BV1Gu1YzLEgn.jpg" alt="cover" width="120"> | 7908 | 2026-12-01 |
-| [岐凤殷简直是潮汐圣女养的哈基米啊，虐了他九千年一点吃的就哄好了，潮汐把他藏到秘密基地，像极了热恋中的小情侣啊](https://www.bilibili.com/video/BV19K1YzjEpf) | <img src="assets/covers/BV19K1YzjEpf.jpg" alt="cover" width="120"> | 7898 | 2026-12-01 |
-| [帮一只哈基米洗掉身上的胶水](https://www.bilibili.com/video/BV1VT1Yz2Eyt) | <img src="assets/covers/BV1VT1Yz2Eyt.jpg" alt="cover" width="120"> | 592 | 2026-12-01 |
-| [哈基米战斗爽之毛孩子大战](https://www.bilibili.com/video/BV1pm1az8Ej1) | <img src="assets/covers/BV1pm1az8Ej1.jpg" alt="cover" width="120"> | 704 | 2026-12-01 |
-| [哈基米战斗爽，一秒钟都不用剪](https://www.bilibili.com/video/BV1fR1az9EEy) | <img src="assets/covers/BV1fR1az9EEy.jpg" alt="cover" width="120"> | 6926 | 2026-12-01 |
-| [哈基米被吓着了](https://www.bilibili.com/video/BV1kb1YzhEpn) | <img src="assets/covers/BV1kb1YzhEpn.jpg" alt="cover" width="120"> | 5045 | 2026-12-01 |
-| [以防你不知道GTA6里有神人把自己家的哈基米涂成了🇺🇸配色](https://www.bilibili.com/video/BV1ys1YzPEm3) | <img src="assets/covers/BV1ys1YzPEm3.jpg" alt="cover" width="120"> | 1107 | 2026-12-01 |
-| [欢迎使用哈基米陪伴服务（5）](https://www.bilibili.com/video/BV1bj1Yz6ETk) | <img src="assets/covers/BV1bj1Yz6ETk.jpg" alt="cover" width="120"> | 1296 | 2026-12-01 |
-| [哈基米](https://www.bilibili.com/video/BV1aQ1Yz1Evp) | <img src="assets/covers/BV1aQ1Yz1Evp.jpg" alt="cover" width="120"> | 573 | 2026-12-01 |
-| [猫: 那个～ 作为著名知识粪子，文化咪，我简单喵两句……](https://www.bilibili.com/video/BV1iH1Rz1EXV) | <img src="assets/covers/BV1iH1Rz1EXV.jpg" alt="cover" width="120"> | 6243 | 2026-12-01 |
-| [极其极其极其的可爱哈基米](https://www.bilibili.com/video/BV16i1YzdEwu) | <img src="assets/covers/BV16i1YzdEwu.jpg" alt="cover" width="120"> | 2426 | 2026-12-01 |
-| [爆笑解说：这些哈基米一直让我笑个不停！](https://www.bilibili.com/video/BV1r11DzCEwc) | <img src="assets/covers/BV1r11DzCEwc.jpg" alt="cover" width="120"> | 1.2万 | 2026-12-01 |
-| [最初的基米和最后的基米一样勇敢](https://www.bilibili.com/video/BV13M1hzME1n) | <img src="assets/covers/BV13M1hzME1n.jpg" alt="cover" width="120"> | 920 | 2026-12-01 |
-| [现代最强哈基米vs史上最强白菜](https://www.bilibili.com/video/BV1ro1Vz6EZ2) | <img src="assets/covers/BV1ro1Vz6EZ2.jpg" alt="cover" width="120"> | 855 | 2026-12-01 |
-| [哈基米炸毛了，大战一触即发](https://www.bilibili.com/video/BV1ZX18z7EX9) | <img src="assets/covers/BV1ZX18z7EX9.jpg" alt="cover" width="120"> | 513 | 2026-12-01 |
-| [人类拱火让哈基米又打起来了](https://www.bilibili.com/video/BV1za1hzDETt) | <img src="assets/covers/BV1za1hzDETt.jpg" alt="cover" width="120"> | 553 | 2026-12-01 |
-| [哈基米不听话天天咬人最终被弃养在路边当流浪猫](https://www.bilibili.com/video/BV1zh1hzHEX7) | <img src="assets/covers/BV1zh1hzHEX7.jpg" alt="cover" width="120"> | 3.3万 | 2026-12-01 |
-| [孩子们，T0哥直播巨史第二慕就遭老罪了！T0哥锐评哈基米你干嘛！三个石像tm的放这么远！](https://www.bilibili.com/video/BV1D31hzNE3D) | <img src="assets/covers/BV1D31hzNE3D.jpg" alt="cover" width="120"> | 6659 | 2026-12-01 |
-| [大东北我的家乡｜特雷森分屯儿【哈基米音乐·4K60·Hi-Res】](https://www.bilibili.com/video/BV1aS1hzuEwm) | <img src="assets/covers/BV1aS1hzuEwm.jpg" alt="cover" width="120"> | 271 | 2026-12-01 |
-| [低级反串都能上当？理中客的智商堪比哈基米](https://www.bilibili.com/video/BV1zJ1ozREtG) | <img src="assets/covers/BV1zJ1ozREtG.jpg" alt="cover" width="120"> | 952 | 2026-11-30 |
-| [俄军哈基米Marusha酱](https://www.bilibili.com/video/BV12K1ozeELH) | <img src="assets/covers/BV12K1ozeELH.jpg" alt="cover" width="120"> | 5094 | 2026-11-30 |
-| [【哈基米音乐】春节序曲｜春节曼波【4K60帧】](https://www.bilibili.com/video/BV1Ya1oz2Ex2) | <img src="assets/covers/BV1Ya1oz2Ex2.jpg" alt="cover" width="120"> | 1432 | 2026-11-30 |
-| [爆笑了，闲鱼Gemini封禁梗，哈基米火了](https://www.bilibili.com/video/BV1V119z3ERN) | <img src="assets/covers/BV1V119z3ERN.jpg" alt="cover" width="120"> | 1.3万 | 2026-11-30 |
-| [啥鸟杵在那，给人吓一跳](https://www.bilibili.com/video/BV1CM1RzsELH) | <img src="assets/covers/BV1CM1RzsELH.jpg" alt="cover" width="120"> | 5827 | 2026-11-30 |
-| [【女流66】打虎英雄66 大号哈基米罢了](https://www.bilibili.com/video/BV1bi1RzKEnC) | <img src="assets/covers/BV1bi1RzKEnC.jpg" alt="cover" width="120"> | 3654 | 2026-11-30 |
-| [一根华仔，从“没有我很多人不知道赛马娘”到账号停更，中间发生了什么](https://www.bilibili.com/video/BV1ep1XzTEqe) | <img src="assets/covers/BV1ep1XzTEqe.jpg" alt="cover" width="120"> | 301 | 2026-11-30 |
-| [哈基米可爱捏](https://www.bilibili.com/video/BV17w1dzEEwL) | <img src="assets/covers/BV17w1dzEEwL.jpg" alt="cover" width="120"> | 4027 | 2026-11-30 |
-| [哈基米过独木桥结果冬泳了](https://www.bilibili.com/video/BV17f1RznEW7) | <img src="assets/covers/BV17f1RznEW7.jpg" alt="cover" width="120"> | 9203 | 2026-11-30 |
-| [【辛巴】辛顺巴演唱超童哈基米曼波串烧！或成今天唯一节目😂](https://www.bilibili.com/video/BV1Wk1XzWELv) | <img src="assets/covers/BV1Wk1XzWELv.jpg" alt="cover" width="120"> | 4123 | 2026-11-30 |
-| [哈基米因为不听话最终被放归大自然](https://www.bilibili.com/video/BV1ct19zXEX7) | <img src="assets/covers/BV1ct19zXEX7.jpg" alt="cover" width="120"> | 1715 | 2026-11-30 |
-| [雷霆哈基米之歌也是登上了大雅之堂](https://www.bilibili.com/video/BV1si1DzSE31) | <img src="assets/covers/BV1si1DzSE31.jpg" alt="cover" width="120"> | 1946 | 2026-11-30 |
-| [闹麻了](https://www.bilibili.com/video/BV19y1QzAEJm) | <img src="assets/covers/BV19y1QzAEJm.jpg" alt="cover" width="120"> | 12.2万 | 2026-11-30 |
-| [奶牛猫并不想接受老吴的邀请](https://www.bilibili.com/video/BV1qg1DzqEnU) | <img src="assets/covers/BV1qg1DzqEnU.jpg" alt="cover" width="120"> | 5332 | 2026-11-30 |
-| [循环歌单｜《霸王舔の小曲》超级棒棒糖“这种小狗最难摸了”](https://www.bilibili.com/video/BV1dj1DzYEj5) | <img src="assets/covers/BV1dj1DzYEj5.jpg" alt="cover" width="120"> | 5.9万 | 2026-11-30 |
-| [⚡厨神大赛⚡](https://www.bilibili.com/video/BV16w1UzNEC9) | <img src="assets/covers/BV16w1UzNEC9.jpg" alt="cover" width="120"> | 72.1万 | 2026-11-29 |
-| [哈基汪这个微基四伏](https://www.bilibili.com/video/BV1ZZ1CzHEZE) | <img src="assets/covers/BV1ZZ1CzHEZE.jpg" alt="cover" width="120"> | 23.2万 | 2026-11-29 |
-| [大号哈基米？](https://www.bilibili.com/video/BV1zK1jzGENc) | <img src="assets/covers/BV1zK1jzGENc.jpg" alt="cover" width="120"> | 2.5万 | 2026-11-29 |
-| [「虎纹章鱼星玖音乐会」当哈基米的小曲登上大雅之堂](https://www.bilibili.com/video/BV1xY1jz9EoA) | <img src="assets/covers/BV1xY1jz9EoA.jpg" alt="cover" width="120"> | 5884 | 2026-11-29 |
-| [猫儿这个好欺负](https://www.bilibili.com/video/BV1eP1gzJE3R) | <img src="assets/covers/BV1eP1gzJE3R.jpg" alt="cover" width="120"> | 2.4万 | 2026-11-28 |
-| [日本捡的聋子猫：啊啊啊啊啊啊啊](https://www.bilibili.com/video/BV1cQ1uzbEFv) | <img src="assets/covers/BV1cQ1uzbEFv.jpg" alt="cover" width="120"> | 48.8万 | 2026-11-28 |
-| [Gemini为什么是神？](https://www.bilibili.com/video/BV1Q614zfE4j) | <img src="assets/covers/BV1Q614zfE4j.jpg" alt="cover" width="120"> | 2.6万 | 2026-11-28 |
-| [🐧祈雨🐧](https://www.bilibili.com/video/BV1K41xzSEXZ) | <img src="assets/covers/BV1K41xzSEXZ.jpg" alt="cover" width="120"> | 111.3万 | 2026-11-27 |
-| [这里的小羊还会咩咩叫！](https://www.bilibili.com/video/BV1PY1xz1E3f) | <img src="assets/covers/BV1PY1xz1E3f.jpg" alt="cover" width="120"> | 6.2万 | 2026-11-27 |
-| [🐱：无止境的吸入几乎快要了我的命](https://www.bilibili.com/video/BV1Ux1xznECc) | <img src="assets/covers/BV1Ux1xznECc.jpg" alt="cover" width="120"> | 2.1万 | 2026-11-27 |
-| [国 运 神 人 大 赛](https://www.bilibili.com/video/BV1GN1Jz6EZY) | <img src="assets/covers/BV1GN1Jz6EZY.jpg" alt="cover" width="120"> | 25.4万 | 2026-11-27 |
-| [纸扎哈基米](https://www.bilibili.com/video/BV1YQ1WzREa2) | <img src="assets/covers/BV1YQ1WzREa2.jpg" alt="cover" width="120"> | 6.8万 | 2026-11-27 |
-| [秒开大师](https://www.bilibili.com/video/BV1wj1szBEee) | <img src="assets/covers/BV1wj1szBEee.jpg" alt="cover" width="120"> | 21.1万 | 2026-11-27 |
-| [家养ai太花token了:为了不被量化，发挥满血模型的性能吧！](https://www.bilibili.com/video/BV1qJ1pzoESu) | <img src="assets/covers/BV1qJ1pzoESu.jpg" alt="cover" width="120"> | 14.1万 | 2026-11-27 |
-| [哈基人给老吴致死量的猫薄荷](https://www.bilibili.com/video/BV1Yg1WzXEDQ) | <img src="assets/covers/BV1Yg1WzXEDQ.jpg" alt="cover" width="120"> | 92.3万 | 2026-11-27 |
-| [原来，老虎和猫咪都是使用一样的底层代码~](https://www.bilibili.com/video/BV1Jm1jz5E7n) | <img src="assets/covers/BV1Jm1jz5E7n.jpg" alt="cover" width="120"> | 26.6万 | 2026-11-26 |
-| [😭💔世上只有妈妈好！懂事小猫卖糖果给妈妈凑药费，看哭无数网友...🎉](https://www.bilibili.com/video/BV1M51JzeEqD) | <img src="assets/covers/BV1M51JzeEqD.jpg" alt="cover" width="120"> | 1641 | 2026-11-26 |
-| [【官方重制版】MONTAGEM SEM PARA (DOUYIN VERSION)](https://www.bilibili.com/video/BV1Jx17zEESJ) | <img src="assets/covers/BV1Jx17zEESJ.jpg" alt="cover" width="120"> | 9.7万 | 2026-11-26 |
-| [嗯？](https://www.bilibili.com/video/BV1mdy1zqEW6) | <img src="assets/covers/BV1mdy1zqEW6.jpg" alt="cover" width="120"> | 725 | 2026-11-25 |
-| [棘背龙形态开启！](https://www.bilibili.com/video/BV19vyrzvEaK) | <img src="assets/covers/BV19vyrzvEaK.jpg" alt="cover" width="120"> | 1344 | 2026-11-25 |
-| [鼠咪vlog-带奶奶奔赴20年前的约会（重发一遍，改了一下开头）](https://www.bilibili.com/video/BV1CoyrznEEV) | <img src="assets/covers/BV1CoyrznEEV.jpg" alt="cover" width="120"> | 1156 | 2026-11-25 |
-| [站起来了](https://www.bilibili.com/video/BV1mryzzXEvf) | <img src="assets/covers/BV1mryzzXEvf.jpg" alt="cover" width="120"> | 16.5万 | 2026-11-25 |
-| [胖猫捣蛋以及被抓系列大合集#ai猫咪剧情#萌宠出道计划 #橘猫](https://www.bilibili.com/video/BV1Hvy6z2E7b) | <img src="assets/covers/BV1Hvy6z2E7b.jpg" alt="cover" width="120"> | 5738 | 2026-11-25 |
-| [天冷了，猫猫们就是爱揣手手](https://www.bilibili.com/video/BV1Nh1AzUECt) | <img src="assets/covers/BV1Nh1AzUECt.jpg" alt="cover" width="120"> | 8.9万 | 2026-11-24 |
-| [请告诉我：谁是世一模](https://www.bilibili.com/video/BV11W1czyE6h) | <img src="assets/covers/BV11W1czyE6h.jpg" alt="cover" width="120"> | 2.4万 | 2026-11-24 |
-| [坏猫咪！](https://www.bilibili.com/video/BV1e1yfzQEQp) | <img src="assets/covers/BV1e1yfzQEQp.jpg" alt="cover" width="120"> | 5.5万 | 2026-11-24 |
-| [AI情感陪伴排行榜_v4](https://www.bilibili.com/video/BV1ciyQz1E7N) | <img src="assets/covers/BV1ciyQz1E7N.jpg" alt="cover" width="120"> | 2.7万 | 2026-11-23 |
-| [🐶🐾 五只可爱的金毛小狗在绿色的草地上嬉戏玩耍 ｜狗的声音](https://www.bilibili.com/video/BV1aiyDzdEan) | <img src="assets/covers/BV1aiyDzdEan.png" alt="cover" width="120"> | 1012 | 2026-11-23 |
-| [纯净版聆听老吴猫叫1小时](https://www.bilibili.com/video/BV17KyQzKEQy) | <img src="assets/covers/BV17KyQzKEQy.jpg" alt="cover" width="120"> | 3.6万 | 2026-11-23 |
-| [众耄之地](https://www.bilibili.com/video/BV1W6yGzzEMQ) | <img src="assets/covers/BV1W6yGzzEMQ.jpg" alt="cover" width="120"> | 1.3万 | 2026-11-22 |
-| [⚡️      小      奶      蛙      ⚡️](https://www.bilibili.com/video/BV1Vey8zqETB) | <img src="assets/covers/BV1Vey8zqETB.jpg" alt="cover" width="120"> | 8.2万 | 2026-11-21 |
-| [美梦基米](https://www.bilibili.com/video/BV1CYsU63E4S) | <img src="assets/covers/BV1CYsU63E4S.jpg" alt="cover" width="120"> | 10.3万 | 2026-11-18 |
-| [当你给大肥鱼安装了生理插件，结果害他窜稀了一整天。。。。](https://www.bilibili.com/video/BV1ncsU6PEYT) | <img src="assets/covers/BV1ncsU6PEYT.jpg" alt="cover" width="120"> | 4.4万 | 2026-11-18 |
-| [【翻倍の小曲】“bomboclat！！”《TIKI TIKI》](https://www.bilibili.com/video/BV13jsA6xE9k) | <img src="assets/covers/BV13jsA6xE9k.jpg" alt="cover" width="120"> | 27.6万 | 2026-11-16 |
-| [五秒一个腿](https://www.bilibili.com/video/BV1yAWq6uE7s) | <img src="assets/covers/BV1yAWq6uE7s.jpg" alt="cover" width="120"> | 26.1万 | 2026-11-13 |
-| [小猴子拯救小猫，大战大老虎](https://www.bilibili.com/video/BV1BwWQ6KEJX) | <img src="assets/covers/BV1BwWQ6KEJX.jpg" alt="cover" width="120"> | 2.2万 | 2026-11-12 |
-| [When Family Members Drive in heavy Road](https://www.bilibili.com/video/BV1avW86PENC) | <img src="assets/covers/BV1avW86PENC.jpg" alt="cover" width="120"> | 2.0万 | 2026-11-09 |
-| [真是一场酣畅淋漓的司凤啊](https://www.bilibili.com/video/BV1YZxF69Ep3) | <img src="assets/covers/BV1YZxF69Ep3.jpg" alt="cover" width="120"> | 345.9万 | 2026-10-30 |
-| [您点的claude 已转接](https://www.bilibili.com/video/BV1FKsX6jEDH) | <img src="assets/covers/BV1FKsX6jEDH.jpg" alt="cover" width="120"> | 57.3万 | 2026-10-28 |
-| [大猫咪](https://www.bilibili.com/video/BV1cmCkBYEQZ) | <img src="assets/covers/BV1cmCkBYEQZ.jpg" alt="cover" width="120"> | 13.3万 | 2025-11-15 |
-| [这一次只能看着它跳下去！](https://www.bilibili.com/video/BV1Xm411X7pp) | <img src="assets/covers/BV1Xm411X7pp.jpg" alt="cover" width="120"> | 449.7万 | 2024-02-02 |
+| [哈基米的幽默日常](https://www.bilibili.com/video/BV1ePkvz1EPD) | <img src="assets/covers/BV1ePkvz1EPD.jpg" alt="cover" width="120"> | 274 | 2026-12-02 |
+| [【哈基米音乐】牙琉响也《爱不完的罪》](https://www.bilibili.com/video/BV1jrkvznENe) | <img src="assets/covers/BV1jrkvznENe.jpg" alt="cover" width="120"> | 255 | 2026-12-02 |
+| [当南方小猫第一次见到雪，反应竟然....](https://www.bilibili.com/video/BV1Fakvz4E1o) | <img src="assets/covers/BV1Fakvz4E1o.jpg" alt="cover" width="120"> | 4685 | 2026-12-02 |
+| [哈基米：快点撸本喵！！](https://www.bilibili.com/video/BV1w8kvzZEtS) | <img src="assets/covers/BV1w8kvzZEtS.jpg" alt="cover" width="120"> | 651 | 2026-12-02 |
+| [报告仙人，我已认真品鉴哈基米猪脚饭](https://www.bilibili.com/video/BV1yTkizaEpL) | <img src="assets/covers/BV1yTkizaEpL.jpg" alt="cover" width="120"> | 503 | 2026-12-02 |
+| [暴躁少爷｜在外霸气，回家软乎乎](https://www.bilibili.com/video/BV1kukizcEpq) | <img src="assets/covers/BV1kukizcEpq.jpg" alt="cover" width="120"> | 8477 | 2026-12-02 |
+| [明日方舟玩家哈基米趁UP主cos熟睡的丈夫时偷舔UP脚，这下UP主可惨了](https://www.bilibili.com/video/BV1pW1kzdE2e) | <img src="assets/covers/BV1pW1kzdE2e.jpg" alt="cover" width="120"> | 389 | 2026-12-02 |
+| [哈基米给哈基米输血?还有这种玩法](https://www.bilibili.com/video/BV1Tj1kzaE3Q) | <img src="assets/covers/BV1Tj1kzaE3Q.jpg" alt="cover" width="120"> | 603 | 2026-12-02 |
+| [哈基米曼波老飞宇鼠鼠的第一个砖皮](https://www.bilibili.com/video/BV1DG1kzPEkC) | <img src="assets/covers/BV1DG1kzPEkC.jpg" alt="cover" width="120"> | 2664 | 2026-12-02 |
+| [基米小院出了个体育生](https://www.bilibili.com/video/BV1TZ1kzYEf8) | <img src="assets/covers/BV1TZ1kzYEf8.jpg" alt="cover" width="120"> | 2819 | 2026-12-02 |
+| [哈基米Episode 33，但是声场反应堆 · 第三十三集开堆](https://www.bilibili.com/video/BV1Vx1Cz5EeF) | <img src="assets/covers/BV1Vx1Cz5EeF.jpg" alt="cover" width="120"> | 110 | 2026-12-02 |
+| [哈基米好像可以摸了，来自哈基米的压迫感](https://www.bilibili.com/video/BV14N1izyExZ) | <img src="assets/covers/BV14N1izyExZ.jpg" alt="cover" width="120"> | 1340 | 2026-12-02 |
+| [当你暴露IP，克劳德和哈基米就像两个极端](https://www.bilibili.com/video/BV15k1kzyEQP) | <img src="assets/covers/BV15k1kzyEQP.jpg" alt="cover" width="120"> | 4.0万 | 2026-12-02 |
+| [哈基米被榴莲臭yue](https://www.bilibili.com/video/BV1Ly1kzGEgF) | <img src="assets/covers/BV1Ly1kzGEgF.jpg" alt="cover" width="120"> | 570 | 2026-12-02 |
+| [太神圣了！现场版《蓝莲哈》！](https://www.bilibili.com/video/BV1LW1Cz1EEU) | <img src="assets/covers/BV1LW1Cz1EEU.jpg" alt="cover" width="120"> | 11.8万 | 2026-12-02 |
+| [基米已乘黑车去，此地空余黄老吴](https://www.bilibili.com/video/BV1k21CzfEf6) | <img src="assets/covers/BV1k21CzfEf6.jpg" alt="cover" width="120"> | 8978 | 2026-12-02 |
+| [哈基米认为可爱的糯糯是什么样子的](https://www.bilibili.com/video/BV1X41CzkExj) | <img src="assets/covers/BV1X41CzkExj.jpg" alt="cover" width="120"> | 575 | 2026-12-02 |
+| [给哈基米干出幸福者退让了](https://www.bilibili.com/video/BV1Sv1CzTEGo) | <img src="assets/covers/BV1Sv1CzTEGo.jpg" alt="cover" width="120"> | 1.7万 | 2026-12-02 |
+| [人类挑战哈基米神之八秒](https://www.bilibili.com/video/BV1p51izBEak) | <img src="assets/covers/BV1p51izBEak.jpg" alt="cover" width="120"> | 1.2万 | 2026-12-02 |
+| [鬼基米](https://www.bilibili.com/video/BV1uS16zcEEU) | <img src="assets/covers/BV1uS16zcEEU.jpg" alt="cover" width="120"> | 1.6万 | 2026-12-02 |
+| [给基米挠美了，这表情是猫啊？](https://www.bilibili.com/video/BV13216zAEss) | <img src="assets/covers/BV13216zAEss.jpg" alt="cover" width="120"> | 2.1万 | 2026-12-02 |
+| [极其哈基米的圣经!! 《今天中午吃什么？》](https://www.bilibili.com/video/BV13216zAEFh) | <img src="assets/covers/BV13216zAEFh.jpg" alt="cover" width="120"> | 103 | 2026-12-02 |
+| [哈基米你不要跑啊](https://www.bilibili.com/video/BV13216zAEsh) | <img src="assets/covers/BV13216zAEsh.jpg" alt="cover" width="120"> | 4644 | 2026-12-02 |
+| [哈基米凭本事拿到的](https://www.bilibili.com/video/BV1TR16zoESH) | <img src="assets/covers/BV1TR16zoESH.jpg" alt="cover" width="120"> | 4337 | 2026-12-02 |
+| [狸花哈基米正和想象中的敌人酣战😼](https://www.bilibili.com/video/BV18Q16zfEKY) | <img src="assets/covers/BV18Q16zfEKY.jpg" alt="cover" width="120"> | 578 | 2026-12-02 |
+| [交响乐演出现场，洛丽塔小姑娘一首哈基米版《朋友的酒》，反差感太搞笑](https://www.bilibili.com/video/BV1dq16zuE8d) | <img src="assets/covers/BV1dq16zuE8d.jpg" alt="cover" width="120"> | 4384 | 2026-12-02 |
+| [His Theme｜存档点前的曼波【哈基米音乐·4K60·Hi-Res】](https://www.bilibili.com/video/BV1xZ16zREnp) | <img src="assets/covers/BV1xZ16zREnp.jpg" alt="cover" width="120"> | 108 | 2026-12-02 |
+| [哈基米说这段不用剪](https://www.bilibili.com/video/BV1wK1rzJEqc) | <img src="assets/covers/BV1wK1rzJEqc.jpg" alt="cover" width="120"> | 358 | 2026-12-02 |
+| [哈基米曼波鼠鼠老非鱼含金量登顶COD m榜一](https://www.bilibili.com/video/BV12B1rz4EaM) | <img src="assets/covers/BV12B1rz4EaM.jpg" alt="cover" width="120"> | 302 | 2026-12-02 |
+| [哈基米OvO](https://www.bilibili.com/video/BV1py1rzWEnK) | <img src="assets/covers/BV1py1rzWEnK.jpg" alt="cover" width="120"> | 188 | 2026-12-02 |
+| [哈基米那南北绿豆](https://www.bilibili.com/video/BV1yk1rz9E7H) | <img src="assets/covers/BV1yk1rz9E7H.jpg" alt="cover" width="120"> | 22 | 2026-12-02 |
+| [来都来了，不得整个基米套餐呐](https://www.bilibili.com/video/BV1KX1BznEN2) | <img src="assets/covers/BV1KX1BznEN2.jpg" alt="cover" width="120"> | 6.9万 | 2026-12-02 |
+| [四只老吴小基米](https://www.bilibili.com/video/BV1QT1kzqEZm) | <img src="assets/covers/BV1QT1kzqEZm.jpg" alt="cover" width="120"> | 735 | 2026-12-02 |
+| [【CF手游】明天万化集市更新哈基米玩偶太古炎渊和拳拳到肉音效卡！](https://www.bilibili.com/video/BV1Pq1zznEhq) | <img src="assets/covers/BV1Pq1zznEhq.png" alt="cover" width="120"> | 1.1万 | 2026-12-02 |
+| [老吴又来逗基米了，今天是老吴视角](https://www.bilibili.com/video/BV1ww1zz5EGQ) | <img src="assets/covers/BV1ww1zz5EGQ.jpg" alt="cover" width="120"> | 1538 | 2026-12-02 |
+| [正在空投哈基米到老吴战场](https://www.bilibili.com/video/BV1FA1zzCEo7) | <img src="assets/covers/BV1FA1zzCEo7.jpg" alt="cover" width="120"> | 1.9万 | 2026-12-02 |
+| [喜爱昴咪的人，既要有怜爱之心，也要有承担责任的品德。能够包容基米的过错，又补偿别人的损失，这才是真心喜爱哈基米](https://www.bilibili.com/video/BV1Xv1ozyEpB) | <img src="assets/covers/BV1Xv1ozyEpB.jpg" alt="cover" width="120"> | 1654 | 2026-12-02 |
+| [哈基米把我大肥鱼抢走了！！！](https://www.bilibili.com/video/BV11v1zzDENv) | <img src="assets/covers/BV11v1zzDENv.jpg" alt="cover" width="120"> | 3554 | 2026-12-02 |
+| [谁能拒绝一只可爱的哈基米猫猫Gemini 表情包呢？](https://www.bilibili.com/video/BV1NS1izyEas) | <img src="assets/covers/BV1NS1izyEas.jpg" alt="cover" width="120"> | 1257 | 2026-12-02 |
+| [哈基米我阐述你的梦](https://www.bilibili.com/video/BV1ry1zzyEDk) | <img src="assets/covers/BV1ry1zzyEDk.jpg" alt="cover" width="120"> | 10.5万 | 2026-12-02 |
+| [哈基米偷拍大肥鱼](https://www.bilibili.com/video/BV1kr1zz2Egv) | <img src="assets/covers/BV1kr1zz2Egv.jpg" alt="cover" width="120"> | 2260 | 2026-12-02 |
+| [经典回顾哈基米燃尽了](https://www.bilibili.com/video/BV1QH1zz8Eg6) | <img src="assets/covers/BV1QH1zz8Eg6.jpg" alt="cover" width="120"> | 2.6万 | 2026-12-02 |
+| [人类成功和哈基米建立老吴连接](https://www.bilibili.com/video/BV17x1izcEbe) | <img src="assets/covers/BV17x1izcEbe.jpg" alt="cover" width="120"> | 5017 | 2026-12-02 |
+| [哈基米：飞起来！](https://www.bilibili.com/video/BV1T11iz7Eis) | <img src="assets/covers/BV1T11iz7Eis.jpg" alt="cover" width="120"> | 348 | 2026-12-02 |
+| [黑夜君临哈基米整合包 塔之镇 特异地形跑图路线](https://www.bilibili.com/video/BV1s51BzjEKM) | <img src="assets/covers/BV1s51BzjEKM.jpg" alt="cover" width="120"> | 1902 | 2026-12-01 |
+| [「个播」哈基泡半夜唱哈基米之歌，实在太通透了](https://www.bilibili.com/video/BV1iY1BzPEvv) | <img src="assets/covers/BV1iY1BzPEvv.jpg" alt="cover" width="120"> | 480 | 2026-12-01 |
+| [林思琪多少娱乐总榜，恭喜X皇升75，感谢哈基米](https://www.bilibili.com/video/BV1G61BzbErh) | <img src="assets/covers/BV1G61BzbErh.jpg" alt="cover" width="120"> | 4695 | 2026-12-01 |
+| [哈基米地躺拳防守反击 野哈飞舞](https://www.bilibili.com/video/BV1Vq1BzhEyY) | <img src="assets/covers/BV1Vq1BzhEyY.jpg" alt="cover" width="120"> | 1972 | 2026-12-01 |
+| [【赛博算命投稿】合肥偶遇三脚哈基米直线工况扫掠](https://www.bilibili.com/video/BV1vU1vzxEib) | <img src="assets/covers/BV1vU1vzxEib.jpg" alt="cover" width="120"> | 288 | 2026-12-01 |
+| [偷窥基米，但是老吴视角](https://www.bilibili.com/video/BV1pj1izTEAn) | <img src="assets/covers/BV1pj1izTEAn.jpg" alt="cover" width="120"> | 3368 | 2026-12-01 |
+| [打工人狂喜：“全基动”起床服务](https://www.bilibili.com/video/BV1fJ1ez4EUH) | <img src="assets/covers/BV1fJ1ez4EUH.jpg" alt="cover" width="120"> | 3440 | 2026-12-01 |
+| [哈基米不会发情了吧](https://www.bilibili.com/video/BV1Wg1ezYEM9) | <img src="assets/covers/BV1Wg1ezYEM9.jpg" alt="cover" width="120"> | 822 | 2026-12-01 |
+| [声控｜要命的可爱｜豆芽方酥，芝士棒，雪姐雪饼，酥大姐奶盖杨枝甘露，金玲新叶，吐泡泡 果仁大板，哈哈 哈基米🥭](https://www.bilibili.com/video/BV1pu1ezPERV) | <img src="assets/covers/BV1pu1ezPERV.jpg" alt="cover" width="120"> | 446 | 2026-12-01 |
+| [哈基米来旅游还有免费食物](https://www.bilibili.com/video/BV1411ezzEkF) | <img src="assets/covers/BV1411ezzEkF.jpg" alt="cover" width="120"> | 565 | 2026-12-01 |
+| [哈基米南北绿豆](https://www.bilibili.com/video/BV19g1vzHEwm) | <img src="assets/covers/BV19g1vzHEwm.jpg" alt="cover" width="120"> | 160 | 2026-12-01 |
+| [你这个坏坏的哈基](https://www.bilibili.com/video/BV11b1vzuEsX) | <img src="assets/covers/BV11b1vzuEsX.jpg" alt="cover" width="120"> | 4463 | 2026-12-01 |
+| [给我猫哥气成啥了，五分钟老吴纯享版](https://www.bilibili.com/video/BV1Mq1azMEtw) | <img src="assets/covers/BV1Mq1azMEtw.jpg" alt="cover" width="120"> | 7.5万 | 2026-12-01 |
+| [是一只黏人小猫耶](https://www.bilibili.com/video/BV1SL1YzgERy) | <img src="assets/covers/BV1SL1YzgERy.jpg" alt="cover" width="120"> | 8458 | 2026-12-01 |
+| [刚钓上一只极品好猫](https://www.bilibili.com/video/BV1tF1ezgEfe) | <img src="assets/covers/BV1tF1ezgEfe.jpg" alt="cover" width="120"> | 6302 | 2026-12-01 |
+| [哈基米这个三吴演义](https://www.bilibili.com/video/BV1v11YzSEcM) | <img src="assets/covers/BV1v11YzSEcM.jpg" alt="cover" width="120"> | 428 | 2026-12-01 |
+| [V圈新瓜！底边小V因见平民观众开喷?贵族直播间你不配看？神人集美“懵懵blank”抽象神人虚拟主播，不如哈基米火羽尼奈，不如看MJ宇宙校园灭建国！毕业去！](https://www.bilibili.com/video/BV1iy1YznENK) | <img src="assets/covers/BV1iy1YznENK.jpg" alt="cover" width="120"> | 2009 | 2026-12-01 |
+| [哈基米 集结！](https://www.bilibili.com/video/BV1QN1hzuESx) | <img src="assets/covers/BV1QN1hzuESx.jpg" alt="cover" width="120"> | 3603 | 2026-12-01 |
+| [嗨，我是哈基米，一个把药理画成动画的新人up主！](https://www.bilibili.com/video/BV1Be1hzJESs) | <img src="assets/covers/BV1Be1hzJESs.jpg" alt="cover" width="120"> | 286 | 2026-12-01 |
+| [【Gemini极其猫】献给每一只努力的子代理小猫](https://www.bilibili.com/video/BV1KH1dzvE1R) | <img src="assets/covers/BV1KH1dzvE1R.jpg" alt="cover" width="120"> | 7587 | 2026-12-01 |
+| [哈基米曼波得吃鼠鼠，沉浸式开饭](https://www.bilibili.com/video/BV14k1RzwE3y) | <img src="assets/covers/BV14k1RzwE3y.jpg" alt="cover" width="120"> | 810 | 2026-11-30 |
+| [这种人要遭报应的](https://www.bilibili.com/video/BV1Ed1RzpEoo) | <img src="assets/covers/BV1Ed1RzpEoo.jpg" alt="cover" width="120"> | 9193 | 2026-11-30 |
+| [哈基米：⚡生与死一切成空⚡【刀剑如梦DJ版】](https://www.bilibili.com/video/BV1wN1XzSE71) | <img src="assets/covers/BV1wN1XzSE71.jpg" alt="cover" width="120"> | 2353 | 2026-11-30 |
+| [这是我们小红书最不厌孩的用户：许愿世界上的所有小孩去*](https://www.bilibili.com/video/BV16T1Xz7ES9) | <img src="assets/covers/BV16T1Xz7ES9.jpg" alt="cover" width="120"> | 6.1万 | 2026-11-30 |
+| [⚡逆 天 擎 天 柱⚡](https://www.bilibili.com/video/BV1Ua1XzcEdN) | <img src="assets/covers/BV1Ua1XzcEdN.jpg" alt="cover" width="120"> | 261.1万 | 2026-11-30 |
+| [感谢GTA6让大家重新认识并喜爱这首歌](https://www.bilibili.com/video/BV1Fe19zUErK) | <img src="assets/covers/BV1Fe19zUErK.jpg" alt="cover" width="120"> | 66.0万 | 2026-11-30 |
+| [这小奶狗咬老鼠毫无技术 全靠勇气](https://www.bilibili.com/video/BV1S81Dz9EJU) | <img src="assets/covers/BV1S81Dz9EJU.jpg" alt="cover" width="120"> | 8.2万 | 2026-11-30 |
+| [摇着尾巴自己就来了！](https://www.bilibili.com/video/BV1uK1SzHEWJ) | <img src="assets/covers/BV1uK1SzHEWJ.jpg" alt="cover" width="120"> | 13.0万 | 2026-11-30 |
+| [西（部）游记 6](https://www.bilibili.com/video/BV1MU1SzXE1K) | <img src="assets/covers/BV1MU1SzXE1K.jpg" alt="cover" width="120"> | 64.2万 | 2026-11-30 |
+| [猫咪:你吩咐我照办，但凡犹豫一秒都是对执行力的不尊重！](https://www.bilibili.com/video/BV1z21UzNEHU) | <img src="assets/covers/BV1z21UzNEHU.jpg" alt="cover" width="120"> | 5.2万 | 2026-11-30 |
+| [人们常常因为有小猫而感到幸福！](https://www.bilibili.com/video/BV1eT1yzLEtv) | <img src="assets/covers/BV1eT1yzLEtv.jpg" alt="cover" width="120"> | 33.2万 | 2026-11-29 |
+| [当你对AI开地狱玩笑](https://www.bilibili.com/video/BV1Bf1CzDEgM) | <img src="assets/covers/BV1Bf1CzDEgM.jpg" alt="cover" width="120"> | 2.7万 | 2026-11-29 |
+| [你一天天](https://www.bilibili.com/video/BV1cp1LzkEip) | <img src="assets/covers/BV1cp1LzkEip.jpg" alt="cover" width="120"> | 50.9万 | 2026-11-29 |
+| [小刻爱哈基米](https://www.bilibili.com/video/BV1MC1VznEkp) | <img src="assets/covers/BV1MC1VznEkp.jpg" alt="cover" width="120"> | 1012 | 2026-11-29 |
+| [这是什么猫](https://www.bilibili.com/video/BV1aL15ztEs7) | <img src="assets/covers/BV1aL15ztEs7.jpg" alt="cover" width="120"> | 3.9万 | 2026-11-29 |
+| [敢咬本鱼尾巴！我要哈气了 哈！哈！](https://www.bilibili.com/video/BV1Ea1MzpE8b) | <img src="assets/covers/BV1Ea1MzpE8b.jpg" alt="cover" width="120"> | 7.0万 | 2026-11-29 |
+| [猫儿这个收音机](https://www.bilibili.com/video/BV14n1gzBEFe) | <img src="assets/covers/BV14n1gzBEFe.jpg" alt="cover" width="120"> | 1.8万 | 2026-11-28 |
+| [猫儿这个燃](https://www.bilibili.com/video/BV1Qh13zSEVj) | <img src="assets/covers/BV1Qh13zSEVj.jpg" alt="cover" width="120"> | 1.6万 | 2026-11-28 |
+| [基米基米叫交嚼](https://www.bilibili.com/video/BV1Qs1TzME2d) | <img src="assets/covers/BV1Qs1TzME2d.jpg" alt="cover" width="120"> | 3605 | 2026-11-28 |
+| [可怜又懂事的小橘（故事合集）](https://www.bilibili.com/video/BV1xj1MzYEYK) | <img src="assets/covers/BV1xj1MzYEYK.jpg" alt="cover" width="120"> | 8.9万 | 2026-11-28 |
+| [基米奈哈气了](https://www.bilibili.com/video/BV1Ni1tzpEZJ) | <img src="assets/covers/BV1Ni1tzpEZJ.jpg" alt="cover" width="120"> | 5630 | 2026-11-27 |
+| [哈基米，曼波😋😋😋](https://www.bilibili.com/video/BV1C91szGEgf) | <img src="assets/covers/BV1C91szGEgf.jpg" alt="cover" width="120"> | 151 | 2026-11-27 |
+| [依旧嚼嚼者](https://www.bilibili.com/video/BV19U1WzdESy) | <img src="assets/covers/BV19U1WzdESy.jpg" alt="cover" width="120"> | 114.4万 | 2026-11-27 |
+| [哈基米从来不怕下大雪](https://www.bilibili.com/video/BV1Xh1pzJEVZ) | <img src="assets/covers/BV1Xh1pzJEVZ.jpg" alt="cover" width="120"> | 1152 | 2026-11-27 |
+| [还在北美豆包？Gemini早就进化成怪物](https://www.bilibili.com/video/BV1ziyfzZEKg) | <img src="assets/covers/BV1ziyfzZEKg.jpg" alt="cover" width="120"> | 14.0万 | 2026-11-26 |
+| [千问🧊🧊 🧊🧊🧊🧊 🧊🧊🧊🧊](https://www.bilibili.com/video/BV1bLyBzQEew) | <img src="assets/covers/BV1bLyBzQEew.jpg" alt="cover" width="120"> | 4.2万 | 2026-11-25 |
+| [坏猫得到一切](https://www.bilibili.com/video/BV19yyfzpEmA) | <img src="assets/covers/BV19yyfzpEmA.jpg" alt="cover" width="120"> | 9.9万 | 2026-11-24 |
+| [【基米】抱抱得了狂犬病的基米](https://www.bilibili.com/video/BV1iByfz4EDF) | <img src="assets/covers/BV1iByfz4EDF.jpg" alt="cover" width="120"> | 9.7万 | 2026-11-24 |
+| [小时候逛超市 结账时的你](https://www.bilibili.com/video/BV1ZiyfzZEaW) | <img src="assets/covers/BV1ZiyfzZEaW.jpg" alt="cover" width="120"> | 1.8万 | 2026-11-24 |
+| [已严肃打卡哈基咪猪脚饭，店长是一只成熟稳重的橘猫](https://www.bilibili.com/video/BV18oyfz5EGM) | <img src="assets/covers/BV18oyfz5EGM.jpg" alt="cover" width="120"> | 3441 | 2026-11-24 |
+| [KDA神之八秒 坏坏的哈基](https://www.bilibili.com/video/BV1xByZzBE6n) | <img src="assets/covers/BV1xByZzBE6n.jpg" alt="cover" width="120"> | 2674 | 2026-11-24 |
+| [《动物迷惑行为大赏333》](https://www.bilibili.com/video/BV15KyLz8Et6) | <img src="assets/covers/BV15KyLz8Et6.jpg" alt="cover" width="120"> | 16.5万 | 2026-11-23 |
+| [屎山论剑：Gemini 4 Neon，多快好省？](https://www.bilibili.com/video/BV1NxyLz2EEa) | <img src="assets/covers/BV1NxyLz2EEa.jpg" alt="cover" width="120"> | 12.9万 | 2026-11-22 |
+| [震惊瘫坐，仿佛看到了鿫基米爆炸](https://www.bilibili.com/video/BV1cQyvzhEKg) | <img src="assets/covers/BV1cQyvzhEKg.jpg" alt="cover" width="120"> | 1935 | 2026-11-22 |
+| [⚡当你不会唱外语歌时be like：⚡](https://www.bilibili.com/video/BV1GByazkECs) | <img src="assets/covers/BV1GByazkECs.jpg" alt="cover" width="120"> | 64.3万 | 2026-11-21 |
+| [Gemini极其猫的神之八秒](https://www.bilibili.com/video/BV1JLyxzPE4H) | <img src="assets/covers/BV1JLyxzPE4H.jpg" alt="cover" width="120"> | 10.7万 | 2026-11-20 |
 
 ---
-*最后更新: 2026-12-01 19:09:14 (自动生成)*
+*最后更新: 2026-12-03 00:15:29 (自动生成)*
 *数据来源: [Bilibili](https://www.bilibili.com)*
 
 ## 使用说明
